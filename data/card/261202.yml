@@ -1,0 +1,128 @@
+about:
+  description: "Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go"
+  license: GPL-3.0
+  homepage: https://terminaltrove.com/tele/
+  head: 8e038ff
+  archived: false
+  latestVersion: "v2.1.6"
+  latestRelease: "v2.1.6"
+  latestPrerelease: "v2.1.6-beta.1"
+  collectedAt: 2026-12-02T23:00:14Z
+timeline:
+  created: 2026-05-08
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 2026-12-02
+popularity:
+  star: 263
+  watcher: 3
+  fork: 38
+  release: 132
+  contributor: 12
+  pullRequest: 45
+  issue: 354
+language:
+  Go: 4326512
+  Shell: 66168
+  Tape: 4447
+  Nix: 3468
+totalBytes: 4400595
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 10
+    mergedPR: 14
+    openPR: 8
+    closedIssue: 7
+    openIssue: 33
+    commit: 119
+  last60d:
+    since: 2026-10-03
+    release: 30
+    mergedPR: 20
+    openPR: 9
+    closedIssue: 22
+    openIssue: 47
+    commit: 271
+  last90d:
+    since: 2026-09-03
+    release: 37
+    mergedPR: 23
+    openPR: 9
+    closedIssue: 52
+    openIssue: 57
+    commit: 379
+  last180d:
+    since: 2026-06-05
+    release: 93
+    mergedPR: 28
+    openPR: 9
+    closedIssue: 166
+    openIssue: 91
+    commit: 656
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 28
+    openPR: 9
+    closedIssue: 247
+    openIssue: 107
+    commit: 791
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 28
+    openPR: 9
+    closedIssue: 247
+    openIssue: 107
+    commit: 792
+total:
+  release: 132
+  mergedPR: 28
+  openPR: 9
+  closedIssue: 247
+  openIssue: 107
+  commit: 792
+---
+path: /home/runner/.x-repo/github.com/sorokin-vladimir/tele
+collectedAt: 2026-12-02T23:00:16Z
+loc:
+  Go:
+    code: 95504
+    comments: 17928
+    blanks: 14886
+    files: 741
+  Sh:
+    code: 1193
+    comments: 364
+    blanks: 206
+    files: 25
+  Yaml:
+    code: 656
+    comments: 273
+    blanks: 96
+    files: 10
+  Toml:
+    code: 83
+    comments: 1
+    blanks: 21
+    files: 1
+  Nix:
+    code: 63
+    comments: 18
+    blanks: 13
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5979
+    blanks: 1888
+    files: 37
+total:
+  code: 97850
+  comments: 24617
+  blanks: 17146
+  files: 815
+---
+
+---

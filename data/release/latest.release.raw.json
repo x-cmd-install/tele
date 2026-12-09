@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3576,
       "digest": "sha256:d2484071f612eb87e2b132b2f879d23f11e5fce11f72933c2b368fffbeeed4b4",
-      "download_count": 41,
+      "download_count": 47,
       "created_at": "2026-12-02T20:34:28Z",
       "updated_at": "2026-12-02T20:34:29Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/checksums.txt"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 32350370,
       "digest": "sha256:d492427dee6dc1519a1f9a265d8ac1763e548444db72db3d72cf8768ad887d7d",
-      "download_count": 52,
+      "download_count": 60,
       "created_at": "2026-12-02T20:34:08Z",
       "updated_at": "2026-12-02T20:34:10Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 30539938,
       "digest": "sha256:70fc20543011858448360ebc36cb3bef4cca974a88167c324a7f310d11251545",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-02T20:34:10Z",
       "updated_at": "2026-12-02T20:34:12Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-linux-arm64"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 10551311,
       "digest": "sha256:0f1b488c7b2d9943ae3a07b2d98597720350641652bf264da658d6ba7f0a046b",
-      "download_count": 21,
+      "download_count": 24,
       "created_at": "2026-12-02T20:33:45Z",
       "updated_at": "2026-12-02T20:33:45Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_darwin_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 11277071,
       "digest": "sha256:559fcc78cc22cab495b9afefe9124ad013a12aba19f394adea9e2606b73c3559",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-02T20:33:46Z",
       "updated_at": "2026-12-02T20:33:47Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_linux_amd64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 19589614,
       "digest": "sha256:0b71fa70417c41eb50b6e62f289aa3bccbdf31dc1552f8bb0ef06a916027100c",
-      "download_count": 54,
+      "download_count": 61,
       "created_at": "2026-12-02T20:33:34Z",
       "updated_at": "2026-12-02T20:33:35Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_amd64.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 17513125,
       "digest": "sha256:df30cf1e742afcef2e90c0d05eb638de2e7e76db3320ebed746a58d204b59728",
-      "download_count": 35,
+      "download_count": 39,
       "created_at": "2026-12-02T20:33:35Z",
       "updated_at": "2026-12-02T20:33:38Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_arm64.zip"

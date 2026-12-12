@@ -14,12 +14,12 @@ x install tele
 
 ## Code insight
 
-Total: **97,499** lines of code across **778** files in the top 5 languages.
+Total: **97,833** lines of code across **780** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 95,504 | 17,928 | 14,886 | 741 |
-| Sh | 1,193 | 364 | 206 | 25 |
+| Go | 95,834 | 17,967 | 14,946 | 743 |
+| Sh | 1,197 | 367 | 206 | 25 |
 | Yaml | 656 | 273 | 96 | 10 |
 | Toml | 83 | 1 | 21 | 1 |
 | Nix | 63 | 18 | 13 | 1 |
@@ -32,74 +32,74 @@ Total: **97,499** lines of code across **778** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.1.6` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Latest**: `v2.1.7` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 41
 
 ## Popularity
 
-- **Stars**: 275 · **Forks**: 40 · **Open issues**: 354 · **Contributors**: 12
+- **Stars**: 276 · **Forks**: 40 · **Open issues**: 354 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 132 · **Merged PRs**: 28 · **Open PRs**: 16 · **Closed issues**: 247 · **Open issues**: 107 · **Commits**: 792
+- **Releases**: 133 · **Merged PRs**: 28 · **Open PRs**: 16 · **Closed issues**: 248 · **Open issues**: 106 · **Commits**: 798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 7 | 12 | 13 | 4 | 25 | 68 |
-| last60d | 2026-10-12 | 26 | 17 | 16 | 16 | 45 | 256 |
-| 90d | 2026-09-12 | 34 | 23 | 16 | 38 | 55 | 350 |
-| last180d | 2026-06-14 | 79 | 27 | 16 | 137 | 88 | 601 |
-| 360d | 2025-12-16 | 100 | 28 | 16 | 247 | 107 | 791 |
-| last720d | 2024-12-21 | 100 | 28 | 16 | 247 | 107 | 792 |
+| 30d | 2026-11-12 | 8 | 12 | 13 | 3 | 25 | 74 |
+| last60d | 2026-10-13 | 25 | 17 | 16 | 16 | 43 | 262 |
+| 90d | 2026-09-13 | 35 | 23 | 16 | 39 | 54 | 356 |
+| last180d | 2026-06-15 | 80 | 27 | 16 | 138 | 87 | 607 |
+| 360d | 2025-12-17 | 100 | 28 | 16 | 248 | 106 | 797 |
+| last720d | 2024-12-22 | 100 | 28 | 16 | 248 | 106 | 798 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/checksums.txt) | 3.5 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/checksums.txt.sigstore.json) | 9.9 KiB | `other` |
-| [tele-2.1.6-1.aarch64.rpm](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-2.1.6-1.aarch64.rpm) | 10.1 MiB | `runtime/rpm/aarch64` |
-| [tele-2.1.6-1.x86_64.rpm](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-2.1.6-1.x86_64.rpm) | 11.1 MiB | `runtime/rpm/x86_64` |
-| [tele-darwin-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-darwin-amd64) | 31.2 MiB | `native/darwin/x64` |
-| [tele-darwin-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-darwin-arm64) | 29.7 MiB | `native/darwin/arm64` |
-| [tele-freebsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-freebsd-amd64) | 30.2 MiB | `other` |
-| [tele-freebsd-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-freebsd-arm64) | 28.6 MiB | `other` |
-| [tele-linux-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-linux-amd64) | 30.9 MiB | `native/linux/x64` |
-| [tele-linux-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-linux-arm64) | 29.1 MiB | `native/linux/arm64` |
-| [tele-netbsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-netbsd-amd64) | 30.5 MiB | `other` |
-| [tele-openbsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-openbsd-amd64) | 30.5 MiB | `other` |
-| [tele-openbsd-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-openbsd-arm64) | 28.9 MiB | `other` |
-| [tele-windows-amd64.exe](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-windows-amd64.exe) | 60.5 MiB | `native/win/x64` |
-| [tele-windows-arm64.exe](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele-windows-arm64.exe) | 56.7 MiB | `native/win/arm64` |
-| [tele_2.1.6_aarch64.apk](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_2.1.6_aarch64.apk) | 10.1 MiB | `other` |
-| [tele_2.1.6_amd64.deb](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_2.1.6_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
-| [tele_2.1.6_arm64.deb](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_2.1.6_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
-| [tele_2.1.6_x86_64.apk](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_2.1.6_x86_64.apk) | 11.2 MiB | `other` |
-| [tele_darwin_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_darwin_amd64.tar.gz) | 10.8 MiB | `native/darwin/x64` |
-| [tele_darwin_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_darwin_amd64.tar.gz.sbom.json) | 118.7 KiB | `native/darwin/x64` |
-| [tele_darwin_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_darwin_arm64.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
-| [tele_darwin_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_darwin_arm64.tar.gz.sbom.json) | 118.7 KiB | `native/darwin/arm64` |
-| [tele_freebsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_freebsd_amd64.tar.gz) | 10.5 MiB | `native/linux/x64` |
-| [tele_freebsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_freebsd_amd64.tar.gz.sbom.json) | 115.8 KiB | `other` |
-| [tele_freebsd_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_freebsd_arm64.tar.gz) | 9.5 MiB | `native/linux/arm64` |
-| [tele_freebsd_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_freebsd_arm64.tar.gz.sbom.json) | 115.8 KiB | `other` |
-| [tele_linux_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_linux_amd64.tar.gz) | 10.8 MiB | `native/linux/x64` |
-| [tele_linux_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_linux_amd64.tar.gz.sbom.json) | 116.8 KiB | `native/linux/x64` |
-| [tele_linux_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_linux_arm64.tar.gz) | 9.8 MiB | `native/linux/arm64` |
-| [tele_linux_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_linux_arm64.tar.gz.sbom.json) | 116.8 KiB | `native/linux/arm64` |
-| [tele_netbsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_netbsd_amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [tele_netbsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_netbsd_amd64.tar.gz.sbom.json) | 120.1 KiB | `other` |
-| [tele_openbsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_openbsd_amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
-| [tele_openbsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_openbsd_amd64.tar.gz.sbom.json) | 120.1 KiB | `other` |
-| [tele_openbsd_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_openbsd_arm64.tar.gz) | 9.6 MiB | `native/linux/arm64` |
-| [tele_openbsd_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_openbsd_arm64.tar.gz.sbom.json) | 120.1 KiB | `other` |
-| [tele_windows_amd64.zip](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_amd64.zip) | 18.7 MiB | `native/win/x64` |
-| [tele_windows_amd64.zip.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_amd64.zip.sbom.json) | 125.9 KiB | `native/win/x64` |
-| [tele_windows_arm64.zip](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_arm64.zip) | 16.7 MiB | `native/win/arm64` |
-| [tele_windows_arm64.zip.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.6/tele_windows_arm64.zip.sbom.json) | 125.9 KiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/checksums.txt) | 3.5 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [tele-2.1.7-1.aarch64.rpm](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-2.1.7-1.aarch64.rpm) | 10.1 MiB | `runtime/rpm/aarch64` |
+| [tele-2.1.7-1.x86_64.rpm](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-2.1.7-1.x86_64.rpm) | 11.1 MiB | `runtime/rpm/x86_64` |
+| [tele-darwin-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-darwin-amd64) | 31.2 MiB | `native/darwin/x64` |
+| [tele-darwin-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-darwin-arm64) | 29.7 MiB | `native/darwin/arm64` |
+| [tele-freebsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-freebsd-amd64) | 30.2 MiB | `other` |
+| [tele-freebsd-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-freebsd-arm64) | 28.6 MiB | `other` |
+| [tele-linux-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-linux-amd64) | 30.9 MiB | `native/linux/x64` |
+| [tele-linux-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-linux-arm64) | 29.2 MiB | `native/linux/arm64` |
+| [tele-netbsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-netbsd-amd64) | 30.5 MiB | `other` |
+| [tele-openbsd-amd64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-openbsd-amd64) | 30.5 MiB | `other` |
+| [tele-openbsd-arm64](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-openbsd-arm64) | 28.9 MiB | `other` |
+| [tele-windows-amd64.exe](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-windows-amd64.exe) | 60.5 MiB | `native/win/x64` |
+| [tele-windows-arm64.exe](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele-windows-arm64.exe) | 56.7 MiB | `native/win/arm64` |
+| [tele_2.1.7_aarch64.apk](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_2.1.7_aarch64.apk) | 10.2 MiB | `other` |
+| [tele_2.1.7_amd64.deb](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_2.1.7_amd64.deb) | 10.8 MiB | `runtime/deb/amd64` |
+| [tele_2.1.7_arm64.deb](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_2.1.7_arm64.deb) | 9.8 MiB | `runtime/deb/arm64` |
+| [tele_2.1.7_x86_64.apk](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_2.1.7_x86_64.apk) | 11.2 MiB | `other` |
+| [tele_darwin_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_darwin_amd64.tar.gz) | 10.8 MiB | `native/darwin/x64` |
+| [tele_darwin_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_darwin_amd64.tar.gz.sbom.json) | 119.4 KiB | `native/darwin/x64` |
+| [tele_darwin_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_darwin_arm64.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
+| [tele_darwin_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_darwin_arm64.tar.gz.sbom.json) | 119.4 KiB | `native/darwin/arm64` |
+| [tele_freebsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_freebsd_amd64.tar.gz) | 10.5 MiB | `native/linux/x64` |
+| [tele_freebsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_freebsd_amd64.tar.gz.sbom.json) | 116.6 KiB | `other` |
+| [tele_freebsd_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_freebsd_arm64.tar.gz) | 9.5 MiB | `native/linux/arm64` |
+| [tele_freebsd_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_freebsd_arm64.tar.gz.sbom.json) | 116.6 KiB | `other` |
+| [tele_linux_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_linux_amd64.tar.gz) | 10.8 MiB | `native/linux/x64` |
+| [tele_linux_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_linux_amd64.tar.gz.sbom.json) | 117.6 KiB | `native/linux/x64` |
+| [tele_linux_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_linux_arm64.tar.gz) | 9.8 MiB | `native/linux/arm64` |
+| [tele_linux_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_linux_arm64.tar.gz.sbom.json) | 117.6 KiB | `native/linux/arm64` |
+| [tele_netbsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_netbsd_amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
+| [tele_netbsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_netbsd_amd64.tar.gz.sbom.json) | 120.8 KiB | `other` |
+| [tele_openbsd_amd64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_openbsd_amd64.tar.gz) | 10.6 MiB | `native/linux/x64` |
+| [tele_openbsd_amd64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_openbsd_amd64.tar.gz.sbom.json) | 120.9 KiB | `other` |
+| [tele_openbsd_arm64.tar.gz](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_openbsd_arm64.tar.gz) | 9.6 MiB | `native/linux/arm64` |
+| [tele_openbsd_arm64.tar.gz.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_openbsd_arm64.tar.gz.sbom.json) | 120.9 KiB | `other` |
+| [tele_windows_amd64.zip](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_windows_amd64.zip) | 18.7 MiB | `native/win/x64` |
+| [tele_windows_amd64.zip.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_windows_amd64.zip.sbom.json) | 126.6 KiB | `native/win/x64` |
+| [tele_windows_arm64.zip](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_windows_arm64.zip) | 16.7 MiB | `native/win/arm64` |
+| [tele_windows_arm64.zip.sbom.json](https://github.com/sorokin-vladimir/tele/releases/download/v2.1.7/tele_windows_arm64.zip.sbom.json) | 126.6 KiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -110,4 +110,4 @@ Install metadata for tele lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:21:07Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:42:55Z._

@@ -14,11 +14,11 @@ x install tele
 
 ## Code insight
 
-Total: **97,833** lines of code across **780** files in the top 5 languages.
+Total: **99,270** lines of code across **788** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 95,834 | 17,967 | 14,946 | 743 |
+| Go | 97,271 | 18,007 | 15,154 | 751 |
 | Sh | 1,197 | 367 | 206 | 25 |
 | Yaml | 656 | 273 | 96 | 10 |
 | Toml | 83 | 1 | 21 | 1 |
@@ -33,27 +33,27 @@ Total: **97,833** lines of code across **780** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.1.7` (2026-12-11)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-13
 - **Assets in release**: 41
 
 ## Popularity
 
-- **Stars**: 276 · **Forks**: 40 · **Open issues**: 354 · **Contributors**: 12
+- **Stars**: 278 · **Forks**: 41 · **Open issues**: 355 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 133 · **Merged PRs**: 28 · **Open PRs**: 16 · **Closed issues**: 248 · **Open issues**: 106 · **Commits**: 798
+- **Releases**: 133 · **Merged PRs**: 30 · **Open PRs**: 15 · **Closed issues**: 249 · **Open issues**: 106 · **Commits**: 801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 8 | 12 | 13 | 3 | 25 | 74 |
-| last60d | 2026-10-13 | 25 | 17 | 16 | 16 | 43 | 262 |
-| 90d | 2026-09-13 | 35 | 23 | 16 | 39 | 54 | 356 |
-| last180d | 2026-06-15 | 80 | 27 | 16 | 138 | 87 | 607 |
-| 360d | 2025-12-17 | 100 | 28 | 16 | 248 | 106 | 797 |
-| last720d | 2024-12-22 | 100 | 28 | 16 | 248 | 106 | 798 |
+| 30d | 2026-11-13 | 8 | 13 | 13 | 4 | 21 | 57 |
+| last60d | 2026-10-14 | 23 | 19 | 15 | 17 | 42 | 233 |
+| 90d | 2026-09-14 | 35 | 25 | 15 | 40 | 54 | 344 |
+| last180d | 2026-06-16 | 79 | 29 | 15 | 137 | 87 | 577 |
+| 360d | 2025-12-18 | 100 | 30 | 15 | 249 | 106 | 800 |
+| last720d | 2024-12-23 | 100 | 30 | 15 | 249 | 106 | 801 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for tele lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:42:55Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:07:36Z._

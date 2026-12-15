@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3576,
       "digest": "sha256:d47132a6701e25f0d9e6c5a1f21fd1e493395cbe0fef6e524af973708bd77038",
-      "download_count": 7,
+      "download_count": 18,
       "created_at": "2026-12-13T15:24:50Z",
       "updated_at": "2026-12-13T15:24:51Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/checksums.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11643448,
       "digest": "sha256:cb5121e21219de47b9ba19ad571092d8c8c51c6eb9ac6b0debda79366970c8f1",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-13T15:24:35Z",
       "updated_at": "2026-12-13T15:24:36Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-2.1.8-1.x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 32749328,
       "digest": "sha256:874fef561c95749df707c37d24004e953ea76ef0e521a51d47bab448f90a209a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T15:24:28Z",
       "updated_at": "2026-12-13T15:24:30Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-darwin-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 31184786,
       "digest": "sha256:45bc3937f65abb7ddad32b49f3289665f3cf28df700ac14f877a9eba1042f726",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-13T15:24:30Z",
       "updated_at": "2026-12-13T15:24:32Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-darwin-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 32424098,
       "digest": "sha256:bc1f49618cfdbd8ca890ce8d73b9d5ec9f3c79b8ff62d7d1b0a565d904cb3fe1",
-      "download_count": 10,
+      "download_count": 28,
       "created_at": "2026-12-13T15:24:20Z",
       "updated_at": "2026-12-13T15:24:21Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 30605474,
       "digest": "sha256:0df995079b18cff074d8aac59220acd621b98c38669c44e3f561d07e46343c62",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-13T15:24:08Z",
       "updated_at": "2026-12-13T15:24:09Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 63534592,
       "digest": "sha256:0cf82e7e5a527d823ec2d4a08cb8930dad5e5ae283c56ec9698e1727965cfc04",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-13T15:24:09Z",
       "updated_at": "2026-12-13T15:24:12Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele-windows-amd64.exe"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 10578124,
       "digest": "sha256:e3bb2eb82ad22fe0d926b9d21287d77c82beb51ded163e8eeb745f3925d4484c",
-      "download_count": 10,
+      "download_count": 16,
       "created_at": "2026-12-13T15:23:54Z",
       "updated_at": "2026-12-13T15:23:55Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_darwin_arm64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 11312617,
       "digest": "sha256:fd4e5539a33b093d330102f9928a41114e46ee91dd1bdf19f3a3d100cebd5ee3",
-      "download_count": 5,
+      "download_count": 12,
       "created_at": "2026-12-13T15:23:55Z",
       "updated_at": "2026-12-13T15:23:56Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_linux_amd64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 10280554,
       "digest": "sha256:19493e84d6c783cbdbfee62c5c2b2982f69d51b9a66c03ec321c7ec59b870220",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-13T15:24:00Z",
       "updated_at": "2026-12-13T15:24:01Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_linux_arm64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 19624929,
       "digest": "sha256:461c5b5399042552240cf7b6e5a70e4e82f20746c54761e3f20e6d03d61dd637",
-      "download_count": 32,
+      "download_count": 46,
       "created_at": "2026-12-13T15:23:57Z",
       "updated_at": "2026-12-13T15:23:58Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_windows_amd64.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 17544464,
       "digest": "sha256:c1a4a5ad00aed035ec0c2df04495ae2c7d34e61ac9b90244b7de822ff992fbfe",
-      "download_count": 18,
+      "download_count": 22,
       "created_at": "2026-12-13T15:24:01Z",
       "updated_at": "2026-12-13T15:24:02Z",
       "browser_download_url": "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.8/tele_windows_arm64.zip"

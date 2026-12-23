@@ -38,22 +38,22 @@ Total: **100,615** lines of code across **799** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 284 · **Forks**: 43 · **Open issues**: 369 · **Contributors**: 14
+- **Stars**: 284 · **Forks**: 44 · **Open issues**: 372 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 136 · **Merged PRs**: 44 · **Open PRs**: 13 · **Closed issues**: 254 · **Open issues**: 115 · **Commits**: 829
+- **Releases**: 136 · **Merged PRs**: 44 · **Open PRs**: 15 · **Closed issues**: 254 · **Open issues**: 118 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 9 | 24 | 10 | 3 | 16 | 53 |
-| last60d | 2026-10-23 | 19 | 31 | 13 | 20 | 47 | 172 |
-| 90d | 2026-09-23 | 36 | 37 | 13 | 32 | 58 | 351 |
-| last180d | 2026-06-25 | 80 | 43 | 13 | 134 | 93 | 599 |
-| 360d | 2025-12-27 | 100 | 44 | 13 | 254 | 115 | 827 |
-| last720d | 2025-01-01 | 100 | 44 | 13 | 254 | 115 | 829 |
+| 30d | 2026-11-23 | 9 | 23 | 12 | 2 | 18 | 53 |
+| last60d | 2026-10-24 | 15 | 31 | 15 | 20 | 50 | 172 |
+| 90d | 2026-09-24 | 35 | 37 | 15 | 31 | 60 | 351 |
+| last180d | 2026-06-26 | 80 | 43 | 15 | 129 | 96 | 599 |
+| 360d | 2025-12-28 | 100 | 44 | 15 | 254 | 118 | 827 |
+| last720d | 2025-01-02 | 100 | 44 | 15 | 254 | 118 | 829 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for tele lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:38:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:06:57Z._

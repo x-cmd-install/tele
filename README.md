@@ -48,12 +48,12 @@ Total: **100,615** lines of code across **799** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 7 | 19 | 11 | 2 | 17 | 53 |
-| last60d | 2026-10-27 | 14 | 31 | 15 | 19 | 46 | 172 |
-| 90d | 2026-09-27 | 35 | 37 | 15 | 31 | 59 | 351 |
-| last180d | 2026-06-29 | 80 | 43 | 15 | 127 | 96 | 599 |
-| 360d | 2025-12-31 | 100 | 44 | 15 | 254 | 118 | 827 |
-| last720d | 2025-01-05 | 100 | 44 | 15 | 254 | 118 | 829 |
+| 30d | 2026-11-27 | 7 | 18 | 11 | 2 | 17 | 36 |
+| last60d | 2026-10-28 | 14 | 31 | 15 | 16 | 46 | 160 |
+| 90d | 2026-09-28 | 35 | 37 | 15 | 31 | 59 | 327 |
+| last180d | 2026-06-30 | 80 | 43 | 15 | 121 | 91 | 579 |
+| 360d | 2026-01-01 | 100 | 44 | 15 | 254 | 118 | 827 |
+| last720d | 2025-01-06 | 100 | 44 | 15 | 254 | 118 | 829 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for tele lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:51:29Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:43:08Z._

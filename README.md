@@ -38,7 +38,7 @@ Total: **100,615** lines of code across **799** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 286 · **Forks**: 47 · **Open issues**: 372 · **Contributors**: 14
+- **Stars**: 286 · **Forks**: 48 · **Open issues**: 372 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **100,615** lines of code across **799** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 7 | 17 | 14 | 2 | 17 | 36 |
-| last60d | 2026-10-29 | 14 | 31 | 18 | 14 | 46 | 160 |
-| 90d | 2026-09-29 | 35 | 37 | 18 | 30 | 58 | 327 |
-| last180d | 2026-07-01 | 79 | 43 | 18 | 120 | 91 | 579 |
-| 360d | 2026-01-02 | 100 | 44 | 18 | 254 | 118 | 827 |
-| last720d | 2025-01-07 | 100 | 44 | 18 | 254 | 118 | 829 |
+| 30d | 2026-11-29 | 7 | 15 | 14 | 2 | 17 | 0 |
+| last60d | 2026-10-30 | 14 | 31 | 18 | 14 | 46 | 0 |
+| 90d | 2026-09-30 | 34 | 37 | 18 | 30 | 58 | 0 |
+| last180d | 2026-07-02 | 78 | 43 | 18 | 120 | 91 | 0 |
+| 360d | 2026-01-03 | 100 | 44 | 18 | 254 | 118 | 0 |
+| last720d | 2025-01-08 | 100 | 44 | 18 | 254 | 118 | 829 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for tele lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:34:09Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:14:37Z._
